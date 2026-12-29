@@ -7,7 +7,7 @@ Python · pandas · Jupyter · BigQuery SQL · Gemini API
 
 [Data cleaning](01_data_inspection.ipynb) · [Customer analysis and campaign demo](02_rfm_segmentation.ipynb) · [BigQuery SQL](03_rfm_bigquery.sql)
 
-![Share of customers and recorded spending by segment. Champions represented 17.3% of customers and 58.0% of spending. At Risk represented 30.6% of customers and 17.0% of spending.](images/segment_share.png)
+![Share of customers and recorded spending by segment](segment_share.png)
 
 ## What I would do with these results
 
